@@ -1,4 +1,4 @@
-# Day 04 — Terminal Arrow Keys, Argument Order & Short vs. Long Flags
+# Day 03 — Terminal Arrow Keys, Argument Order & Short vs. Long Flags
 
 Today I practiced terminal navigation shortcuts, command argument order, and equivalent short/long flags:
 
